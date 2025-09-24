@@ -95,7 +95,7 @@ pipeline {
 
                         // Also push latest
                         sh "docker tag amazon mujeebks10/amazon:latest"
-                        sh "docker push hmujeebks10/amazon:latest"
+                        sh "docker push mujeebks10/amazon:latest"
                     }
                 }
             }
